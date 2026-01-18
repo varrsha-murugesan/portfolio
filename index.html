@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Varrsha M | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">Varrsha<span>.</span></a>
+
+      <nav class="links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <p class="badge">Student Portfolio • AIML</p>
+        <h1>
+          Hi, I’m <span class="grad">Varrsha M</span><br/>
+          <span class="sub">Integrated M.Sc. AIML Student</span>
+        </h1>
+        <p class="lead">
+          Aspiring student with hands-on experience in Machine Learning, Computer Vision,
+          Healthcare AI, and real-time deployment using Streamlit & Flask.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="Varrsha_ds resume.pdf" download>Download Resume</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </div>
+
+        <div class="social">
+          <a target="_blank" rel="noreferrer" href="https://github.com/varrsha-murugesan">GitHub</a>
+          <span>•</span>
+          <a target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/varrsha-murugesan/">LinkedIn</a>
+          <span>•</span>
+          <a href="mailto:varrsha1216@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card glow">
+          <h3>Quick Highlights</h3>
+          <ul class="bullets">
+            <li>Healthcare AI + U-Net + Ensemble ML</li>
+            <li>IoT + ML + AWS (IoT Core, DynamoDB)</li>
+            <li>Computer Vision (CNN–ANN)</li>
+            <li>Hackathon Special Mentions</li>
+          </ul>
+          <div class="mini-stats">
+            <div class="stat">
+              <p class="stat-num">8.72</p>
+              <p class="stat-label">CGPA</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num">4+</p>
+              <p class="stat-label">Projects</p>
+            </div>
+            <div class="stat">
+              <p class="stat-num">2028</p>
+              <p class="stat-label">Grad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="title">About</h2>
+      <p class="text">
+        I’m an Integrated Masters student in Artificial Intelligence & Machine Learning at
+        Coimbatore Institute of Technology. I enjoy building ML solutions end-to-end—from
+        data preprocessing and model training to deployment with clean, user-friendly interfaces.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Education</h3>
+          <p class="muted">Integrated M.Sc. Artificial Intelligence & Machine Learning</p>
+          <p>Coimbatore Institute of Technology, Coimbatore</p>
+          <p class="muted">Expected Graduation: July 2028 • CGPA: 8.72/10 (as of 4th sem)</p>
+        </div>
+
+        <div class="card">
+          <h3>Interests</h3>
+          <div class="chips">
+            <span class="chip">Machine Learning</span>
+            <span class="chip">Computer Vision</span>
+            <span class="chip">Healthcare AI</span>
+            <span class="chip">Predictive Analytics</span>
+            <span class="chip">Deployment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <h2 class="title">Skills</h2>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>Languages</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">C</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Libraries</h3>
+          <div class="chips">
+            <span class="chip">Scikit-learn</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">NumPy</span>
+            <span class="chip">Matplotlib</span>
+            <span class="chip">Seaborn</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Deployment & Cloud</h3>
+          <div class="chips">
+            <span class="chip">Streamlit</span>
+            <span class="chip">Flask</span>
+            <span class="chip">REST API</span>
+            <span class="chip">AWS IoT Core</span>
+            <span class="chip">DynamoDB</span>
+            <span class="chip">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="row">
+        <h2 class="title">Projects</h2>
+        <p class="muted">Click “View Details” to open an interactive popup.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="p-card" data-project="cardio">
+          <h3>Cardio Detect (KBIS + ML)</h3>
+          <p class="muted">U-Net • Ensemble Learning • Streamlit</p>
+          <p class="small">
+            Hybrid ML system for blood vessel blockage detection using segmentation + scoring.
+          </p>
+          <div class="p-actions">
+            <button class="btn smallbtn primary openModal">View Details</button>
+            <a class="btn smallbtn" target="_blank" rel="noreferrer" href="https://github.com/varrsha-murugesan">Source</a>
+          </div>
+        </article>
+
+        <article class="p-card" data-project="gene">
+          <h3>Gene–Disease Classification & Drug Repurposing</h3>
+          <p class="muted">XGBoost • Random Forest • Bioinformatics</p>
+          <p class="small">
+            Multi-class gene expression classification with pathway clustering and biomarker insights.
+          </p>
+          <div class="p-actions">
+            <button class="btn smallbtn primary openModal">View Details</button>
+            <a class="btn smallbtn" target="_blank" rel="noreferrer" href="https://github.com/varrsha-murugesan">Source</a>
+          </div>
+        </article>
+
+        <article class="p-card" data-project="safezone">
+          <h3>SafeZone AI</h3>
+          <p class="muted">IoT • Random Forest • AWS</p>
+          <p class="small">
+            Real-time hazard detection using Arduino sensors with cloud alerts & dashboard monitoring.
+          </p>
+          <div class="p-actions">
+            <button class="btn smallbtn primary openModal">View Details</button>
+            <a class="btn smallbtn" target="_blank" rel="noreferrer" href="https://github.com/varrsha-murugesan">Source</a>
+          </div>
+        </article>
+
+        <article class="p-card" data-project="smartcampus">
+          <h3>SmartCampus ID Detector</h3>
+          <p class="muted">CNN–ANN • Computer Vision • Preprocessing</p>
+          <p class="small">
+            Multi-class ID detection system with robust preprocessing and near 99% accuracy.
+          </p>
+          <div class="p-actions">
+            <button class="btn smallbtn primary openModal">View Details</button>
+            <a class="btn smallbtn" target="_blank" rel="noreferrer" href="https://github.com/varrsha-murugesan">Source</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="section alt" id="achievements">
+    <div class="container">
+      <h2 class="title">Achievements & Certifications</h2>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Achievements</h3>
+          <ul class="bullets">
+            <li>Special Mention — KLA UNHACK (Inter-college Hackathon)</li>
+            <li>Special Mention — CODE VORTEX (CIT x KLA Alumni)</li>
+            <li>Co-organized CISKA Marathon (2000+ participants) for 3 years</li>
+            <li>Zonal Gold & District Bronze medalist (Athletics)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Certifications</h3>
+          <ul class="bullets">
+            <li>Business Intelligence & Analytics (NPTEL) — Jan–Apr 2025</li>
+          </ul>
+          <a class="btn smallbtn" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/varrsha-murugesan/">
+            View on LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="title">Contact</h2>
+      <p class="text">
+        Want to collaborate or discuss opportunities? Feel free to reach out.
+      </p>
+
+      <div class="contact-card">
+        <a class="contact-item" href="mailto:varrsha1216@gmail.com">
+          <span>Email</span>
+          <strong>varrsha1216@gmail.com</strong>
+        </a>
+
+        <a class="contact-item" target="_blank" rel="noreferrer" href="https://github.com/varrsha-murugesan">
+          <span>GitHub</span>
+          <strong>varrsha-murugesan</strong>
+        </a>
+
+        <a class="contact-item" target="_blank" rel="noreferrer" href="https://www.linkedin.com/in/varrsha-murugesan/">
+          <span>LinkedIn</span>
+          <strong>varrsha-murugesan</strong>
+        </a>
+      </div>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Varrsha M • Built with ❤️</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Project</h3>
+        <button class="x" id="closeModal" aria-label="Close">✕</button>
+      </div>
+      <p class="muted" id="modalTech"></p>
+      <p class="text" id="modalDesc"></p>
+
+      <div class="modal-list" id="modalPoints"></div>
+
+      <div class="modal-actions">
+        <a class="btn smallbtn primary" id="modalSource" target="_blank" rel="noreferrer">Source Code</a>
+        <button class="btn smallbtn" id="copyTitle">Copy Title</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
